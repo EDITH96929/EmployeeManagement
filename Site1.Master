@@ -1,0 +1,32 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="EmployeeManagement.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            <h2>Employee Registration</h2>
+
+            <asp:LinkButton ID="LinkHome" runat="server" PostBackUrl="~/VIEW/home.aspx">LinkButton</asp:LinkButton>
+
+                <br />
+
+            <asp:LinkButton ID="LinkLogin" runat="server" PostBackUrl="~/VIEW/login.aspx">LinkButton</asp:LinkButton>
+
+
+                <br />
+
+            <asp:LinkButton ID="LinkSignUP" runat="server" PostBackUrl="~/VIEW/Employee.aspx" OnClick="LinkSignUP_Click">LinkButton</asp:LinkButton>
+
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
